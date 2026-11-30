@@ -28,4 +28,7 @@ Ajudar a pessoa a identificar experiências que já tem, como um projeto da esco
 
 [Primeiro Passo no Figma](https://www.figma.com/design/LWkXelsVYs7ltykqkFL5iC/)
 
+[Video Youtube](https://youtu.be/BiVqaEHcM5Y)
+
+
 O acesso depende das configurações de compartilhamento do arquivo.
